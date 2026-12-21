@@ -115,6 +115,72 @@ li::before{border-radius:7px}
 .stp .n{font-family:'DM Sans',sans-serif;font-size:24px}
 .stp p b{font-family:'DM Sans',sans-serif;font-size:16px}
 h1{font-size:38px}.card h3{font-size:20px}@media(max-width:700px){#ft .br{display:none}}
+
+/* ═══ MODO CELULAR (pantalla estrecha o baja): una columna, letra legible, se desplaza hacia abajo ═══ */
+html.m,html.m body{height:100%;overflow:hidden}
+.m #stage{position:fixed;left:0;top:0;right:0;bottom:0;width:auto;height:auto;transform:none!important;border-radius:0;box-shadow:none;display:flex;flex-direction:column;background:#fff}
+.m #slides{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;position:relative}
+.m .sl,.m .sl.on{position:relative;inset:auto;display:block;padding:0 0 22px;min-height:100%;animation:none}
+.m .sl>.chip,.m .sl>h1,.m .sl>.lead{margin-left:18px;margin-right:18px}
+.m .sl>.chip{margin-top:16px}
+.m h1{font-size:27px;line-height:1.15}
+.m .lead{font-size:17px}
+.m .band{position:relative;width:auto;bottom:auto;padding:12px 18px;flex-direction:row;align-items:center;gap:12px;min-height:0}
+.m .band::before,.m .band::after,.m .band .toc{display:none}
+.m .band .nm{font-size:42px;margin:0}
+.m .band .sn{margin:0;font-size:12px}
+.m .band>div:nth-child(3){font-size:30px!important;margin:0!important}
+.m .band>div:nth-child(4){margin:0!important;font-size:15px!important}
+.m .bd{position:static!important;display:grid!important;grid-template-columns:1fr!important;grid-template-rows:none!important;grid-auto-rows:auto!important;gap:14px!important;padding:14px 18px 0;align-content:start!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important}
+.m .bd>*{grid-column:auto!important;grid-row:auto!important;min-width:0}
+.m .card,.m .card.f{overflow:visible;font-size:17px;min-height:0!important;height:auto!important}
+.m .card h3{font-size:18px}
+.m .em{font-size:26px}.m .big{font-size:44px}
+.m .warn{font-size:16px}
+.m .pill{font-size:15px}.m .pill.l{font-size:14px}
+.m .bar{height:auto;flex-wrap:wrap}.m .bar span{font-size:14px;padding:6px 10px;white-space:normal;flex:1 1 auto!important}
+.m .steps{grid-template-columns:1fr 1fr;row-gap:14px}.m .steps::before,.m .route::before{display:none}
+.m .stp p{font-size:15px}.m .stp p b{font-size:16px}
+.m .route{grid-template-columns:repeat(3,1fr);row-gap:10px}
+.m .rs p{font-size:14px}
+.m .ch{font-size:16px;padding:7px 14px}
+.m .li{font-size:14px;min-height:38px}
+.m .ft2{position:static;margin:6px 18px 0;text-align:left}
+.m #ft{position:relative;flex:none;left:0!important;height:54px;padding:0 12px;border-top:3px solid #EEF2FF}
+.m #prog{position:fixed;left:0!important;bottom:54px;z-index:6}
+.m #idx{padding:18px 16px;overflow:auto;z-index:30}
+.m #idx h2{font-size:24px}
+.m #idx .gr{grid-template-columns:1fr 1fr}
+.m #idx button{font-size:15px;padding:10px 12px}
+.m #idx .x{right:14px;top:12px;width:40px;height:40px}
+.m #cnt{min-width:48px;font-size:14px}
+.m #menu{font-size:13px;padding:8px 12px}
+
+/* portada en celular */
+.m .cv0{position:relative!important;inset:auto!important;overflow:visible!important;padding:22px 18px 8px;display:flex;flex-direction:column;gap:16px}
+.m .cvd{display:none!important}
+.m .cvl,.m .cvt,.m .cvp,.m .cvs{position:static!important;width:auto!important;max-width:none!important}
+.m .cvl{font-size:12px!important}
+.m .cvt>div:first-child{font-size:20px!important}
+.m .cvt>div:nth-child(2){font-size:42px!important}
+.m .cvt p{font-size:17px!important;margin-top:12px!important}
+.m .cvp{font-size:15px!important}
+.m .cvs{background:#1E40FF;border-radius:18px;padding:18px 20px;gap:16px!important}
+.m .cvs>div>div:first-child{font-size:34px!important}
+.m .cvs>div>div:last-child{font-size:15px!important}
+/* cuadrículas y elementos fijos de las demás diapositivas */
+.m .sl [style*="grid-template-columns"]{grid-template-columns:1fr!important}
+.m .sl [style*="grid-template-columns:repeat("]{grid-template-columns:1fr 1fr!important}
+.m .sl [style*="grid-template-rows:repeat("]{grid-template-columns:1fr!important}
+.m .sl [style*="grid-template-rows"]{grid-template-rows:none!important}
+.m .sl [style*="position:absolute"]{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important;height:auto!important;inset:auto!important}
+.m .sl [style*="width:"]{max-width:100%!important}
+.m .wkr{padding:18px 18px 4px;display:grid!important;gap:14px!important}
+.m .wkr .card{font-size:17px!important;padding:10px 2px 0!important}
+.m .wkr>div:first-child{font-size:22px!important}
+.m .card,.m .card.f{font-size:17px!important}
+.m .card p{font-size:inherit}
+@media (max-height:520px){.m .band{display:none}.m .sl>.chip{margin-top:10px}.m h1{font-size:22px}.m .lead{font-size:15px}.m .cv0{padding-top:12px}.m .cvt>div:nth-child(2){font-size:34px!important}}
 </style>
 </head>
 <body>
@@ -136,16 +202,16 @@ const S=[]; // {c,sec,title,html|fn}
 const add=(c,sec,title,lead,body,cols,extra)=>S.push({c,sec,title,html:`${head(sec,title,lead)}<div class="bd" style="${cols||''}">${body}</div>${extra||''}`});
 
 /* 1 PORTADA */
-S.push({c:C.blue,sec:'Portada',title:'Portada',cover:true,html:`<div style="position:absolute;inset:0;overflow:hidden">
-<div style="position:absolute;right:0;top:0;bottom:52px;width:430px;background:${C.blue}"></div>
-<div style="position:absolute;right:300px;top:-60px;width:210px;height:210px;border-radius:50%;background:${C.amb}"></div>
-<div style="position:absolute;right:-70px;bottom:-30px;width:260px;height:260px;border-radius:50%;border:34px solid rgba(255,255,255,.22)"></div>
-<div style="position:absolute;left:60px;top:50px;font-weight:800;font-size:14px;letter-spacing:.14em;color:${C.coral}">SERVICIO DE ANESTESIOLOGÍA Y REANIMACIÓN<br>SUBRED SUROCCIDENTE</div>
-<div style="position:absolute;left:60px;top:150px;width:760px"><div style="font-family:'DM Sans';font-weight:800;font-size:30px">Tu ruta por la rotación de</div>
+S.push({c:C.blue,sec:'Portada',title:'Portada',cover:true,html:`<div class="cv0" style="position:absolute;inset:0;overflow:hidden">
+<div class="cvd" style="position:absolute;right:0;top:0;bottom:52px;width:430px;background:${C.blue}"></div>
+<div class="cvd" style="position:absolute;right:300px;top:-60px;width:210px;height:210px;border-radius:50%;background:${C.amb}"></div>
+<div class="cvd" style="position:absolute;right:-70px;bottom:-30px;width:260px;height:260px;border-radius:50%;border:34px solid rgba(255,255,255,.22)"></div>
+<div class="cvl" style="position:absolute;left:60px;top:50px;font-weight:800;font-size:14px;letter-spacing:.14em;color:${C.coral}">SERVICIO DE ANESTESIOLOGÍA Y REANIMACIÓN<br>SUBRED SUROCCIDENTE</div>
+<div class="cvt" style="position:absolute;left:60px;top:150px;width:760px"><div style="font-family:'DM Sans';font-weight:800;font-size:30px">Tu ruta por la rotación de</div>
 <div style="font-family:'DM Sans';font-weight:900;font-size:68px;line-height:1.08;margin-top:6px"><span style="background:linear-gradient(transparent 60%,${C.amb} 60%)">Anestesio&shy;logía</span> 🫁</div>
 <p style="font-size:23px;margin-top:22px;max-width:640px;line-height:1.4">Guía para <b>estudiantes de Medicina</b> (2–6 semanas) e <b>internos</b> (1 o 2 meses). Cada semana es una estación: un taller, una práctica, un paso más hacia una anestesia segura.</p></div>
-<div style="position:absolute;left:60px;bottom:78px;font-weight:700;font-size:18px">Pulsa <b style="background:${C.ink};color:#fff;border-radius:8px;padding:2px 10px">→</b> o desliza para empezar</div>
-<div style="position:absolute;right:46px;top:96px;width:340px;color:#fff;display:grid;gap:22px">${[['1','taller por semana, individual'],['20+','preguntas por examen más caso clínico'],['50%','de la nota práctica es el caso clínico'],['≥10%','de inasistencias injustificadas = 0.0']].map(x=>`<div><div style="font-family:'DM Sans';font-weight:900;font-size:44px;line-height:1">${x[0]}</div><div style="font-size:17px;margin-top:2px">${x[1]}</div></div>`).join('')}</div></div>`});
+<div class="cvp" style="position:absolute;left:60px;bottom:78px;font-weight:700;font-size:18px">Pulsa <b style="background:${C.ink};color:#fff;border-radius:8px;padding:2px 10px">→</b> o desliza para empezar</div>
+<div class="cvs" style="position:absolute;right:46px;top:96px;width:340px;color:#fff;display:grid;gap:22px">${[['1','taller por semana, individual'],['20+','preguntas por examen más caso clínico'],['50%','de la nota práctica es el caso clínico'],['≥10%','de inasistencias injustificadas = 0.0']].map(x=>`<div><div style="font-family:'DM Sans';font-weight:900;font-size:44px;line-height:1">${x[0]}</div><div style="font-size:17px;margin-top:2px">${x[1]}</div></div>`).join('')}</div></div>`});
 
 /* 2 RUTA / BIENVENIDA */
 add(C.coral,'ESTACIÓN 1 · BIENVENIDA','Bienvenida <b>👋</b>','Un mensaje del coordinador académico',
@@ -222,7 +288,7 @@ W.forEach((w,i)=>{
   <p style="font-size:19px;margin-top:10px;opacity:.95">${w.sub}</p>
   <div style="margin-top:18px"><span class="pill w" style="--c:${w.col}">⏱️ ${w.h}</span><span class="pill w" style="--c:${w.col}">${w.br}</span><span class="pill w" style="--c:${w.col}">${w.mod}</span>${w.solo?`<span class="pill w" style="--c:${C.vio}">Solo internos · 2 meses</span>`:''}</div>
   <p style="font-size:16px;margin-top:10px">${who.length?who.join('<br>'):'📖 Guía de consulta'}</p></div>
- <div style="position:absolute;left:372px;right:44px;top:30px;bottom:70px;display:grid;grid-template-rows:auto 1fr auto;gap:12px">
+ <div class="wkr" style="position:absolute;left:372px;right:44px;top:30px;bottom:70px;display:grid;grid-template-rows:auto 1fr auto;gap:12px">
   <div style="font-size:26px;font-weight:800;color:${w.col}">🎯 Al terminar podrás</div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start">${w.obj.map(o=>`<div class="card" style="--c:${w.col};font-size:20px;padding:10px 4px 0;border-top-width:6px">${o}</div>`).join('')}</div>
   <div><div style="font-size:19px;font-weight:800;color:${w.col};margin-bottom:6px">📌 Contenidos</div>${w.con.map(c=>`<span class="pill l" style="font-size:16px;padding:3px 12px;margin-bottom:5px">${c}</span>`).join('')}</div></div>`});
@@ -267,7 +333,7 @@ add(C.teal,'ESTACIÓN 6 · NORMAS','Accidentes biológicos y <b>tu día en sala<
 const $=s=>document.querySelector(s);
 let n=0,who='est',wk=3;
 const secs=[['Bienvenida y primer día',2,C.coral],['Cómo funciona cada semana',6,C.green],['Talleres según tu duración',8,C.org],['Cómo se evalúa',9,C.vio],['Programa semanal',12,C.teal],['Normas de rotación',23,C.blue]];
-function sizeIt(){const k=Math.min(innerWidth/1280,innerHeight/720)*.98;$('#stage').style.transform=`scale(${k}) translate(-50%,-50%)`}
+function sizeIt(){const m=innerWidth<900||innerHeight<520;document.documentElement.classList.toggle('m',m);if(m){$('#stage').style.transform='none';return}const k=Math.min(innerWidth/1280,innerHeight/720)*.98;$('#stage').style.transform=`scale(${k}) translate(-50%,-50%)`}
 function durHTML(){
  const o=who==='est'?[2,3,4,5,6]:[4,5,8,9]; if(!o.includes(wk))wk=o[0];
  const rows=W.map(w=>({w,in:(who==='est'?w.est:w.int).includes(wk)}));const k=rows.filter(r=>r.in).length;
@@ -306,7 +372,7 @@ function render(){
  el.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>go(+b.dataset.g));
  history.replaceState(null,'','#'+(n+1));
 }
-function go(i){n=Math.max(0,Math.min(S.length-1,i));$('#idx').classList.remove('on');render()}
+function go(i){n=Math.max(0,Math.min(S.length-1,i));$('#idx').classList.remove('on');render();$('#slides').scrollTop=0}
 $('#pv').onclick=()=>go(n-1);$('#nx').onclick=()=>go(n+1);
 $('#menu').onclick=()=>$('#idx').classList.add('on');$('#ix').onclick=()=>$('#idx').classList.remove('on');
 $('#gr').innerHTML=secs.map(s=>`<button style="--c:${s[2]}" data-i="${s[1]-1}">${s[0]}<small>Diapositiva ${s[1]}</small></button>`).join('');
